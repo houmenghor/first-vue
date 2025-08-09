@@ -1,0 +1,11 @@
+@font-face {
+  font-family: 'koulen';
+  src: url('../fonts/Koulen-Regular.ttf');
+}
+body{
+  font-family: 'koulen';
+}
+
+.active {
+  color: red !important;
+}
